@@ -1,0 +1,12 @@
+# Protect core course materials, configuration, and documentation
+/01-introduction-to-php/       @shauryagautam
+/02-php-syntax-and-variables/  @shauryagautam
+/03-data-types-and-operators/  @shauryagautam
+/04-decisions-and-loops/       @shauryagautam
+/05-functions/                 @shauryagautam
+/06-strings/                   @shauryagautam
+/projects/                     @shauryagautam
+/.devcontainer/                @shauryagautam
+/.github/                      @shauryagautam
+/README.md                     @shauryagautam
+/STUDENT_INSTRUCTIONS.md       @shauryagautam
